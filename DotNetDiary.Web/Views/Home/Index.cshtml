@@ -1,0 +1,242 @@
+﻿@* @model List<DotNetDiary.Web.Models.Domain.BlogPost>
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<!-- Hero Section -->
+<div class="container col-xxl-10 px-4 py-5">
+    <div class="row align-items-center g-5">
+        <div class="col-12 col-lg-6">
+            <h1 class="display-4 fw-bold lh-1 mb-3 text-primary">
+                DotNet Diary
+            </h1>
+            <p class="lead text-secondary">
+                DotNet Diary is your go-to blog for practical insights, tips, and tutorials on ASP.NET, C#, and modern .NET development.
+                Whether you're a beginner or seasoned developer, you'll find clear, real-world solutions, coding best practices, and
+                hands-on guidance to boost your productivity and deepen your .NET expertise.
+            </p>
+            <a href="#latest-posts" class="btn btn-primary btn-lg rounded-pill shadow-sm mt-3">
+                Explore Latest Posts
+            </a>
+        </div>
+        <div class="col-12 col-lg-6 text-center">
+            <img src="https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg"
+                 class="img-fluid rounded shadow-lg" alt="DotNet Diary Banner" />
+        </div>
+    </div>
+</div>
+
+<!-- Latest Posts -->
+<div class="container my-5" id="latest-posts">
+    <div class="row justify-content-center">
+        <div class="col-12 col-lg-10">
+            @if (Model != null && Model.Any())
+            {
+                <div class="row g-4">
+                    @foreach (var blogPost in Model)
+                    {
+                        <div class="col-12 col-md-6 col-lg-4">
+                            <div class="card h-100 border-0 shadow-sm rounded-3">
+                                @if (!string.IsNullOrEmpty(blogPost.FeaturedImageUrl))
+                                {
+                                    <img src="@blogPost.FeaturedImageUrl" alt="@blogPost.Heading"
+                                         class="card-img-top rounded-top" style="height: 200px; object-fit: cover;" />
+                                }
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="card-title fw-bold">@blogPost.Heading</h5>
+                                    <div class="text-muted small mb-2">
+                                        <i class="bi bi-person-circle me-1"></i>@blogPost.Author &nbsp;|&nbsp;
+                                        <i class="bi bi-calendar-event me-1"></i>@blogPost.PublishedDate.ToString("MMMM dd, yyyy")
+                                    </div>
+                                    <div class="mb-3">
+                                        @foreach (var tag in blogPost.Tags)
+                                        {
+                                            <span class="badge bg-secondary me-1">
+                                                <i class="bi bi-tag-fill me-1"></i>@tag.DisplayName
+                                            </span>
+                                        }
+                                    </div>
+                                    <p class="text-secondary flex-grow-1">@blogPost.ShortDescription</p>
+                                    <a class="btn btn-outline-primary mt-auto rounded-pill"
+                                       asp-area=""
+                                       asp-controller="Blogs"
+                                       asp-action="Index"
+                                       asp-route-urlHandle="@blogPost.UrlHandle">
+                                        Read More
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                </div>
+            }
+            else
+            {
+                <div class="alert alert-warning text-center mt-4">
+                    <i class="bi bi-exclamation-circle me-2"></i>No blog posts available at the moment.
+                </div>
+            }
+        </div>
+    </div>
+</div>
+
+ *@
+
+@model List<DotNetDiary.Web.Models.Domain.BlogPost>
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<!-- Hero Section -->
+<div class="container col-xxl-10 px-4 py-5">
+    <div class="row align-items-center g-5">
+        <div class="col-12 col-lg-6">
+            <h1 class="display-4 fw-bold lh-1 mb-3 text-primary">
+                DotNet Diary
+            </h1>
+            <p class="lead text-secondary">
+                DotNet Diary is your go-to blog for practical insights, tips, and tutorials on ASP.NET, C#, and modern .NET development.
+                Whether you're a beginner or seasoned developer, you'll find clear, real-world solutions, coding best practices, and
+                hands-on guidance to boost your productivity and deepen your .NET expertise.
+            </p>
+            <a href="#latest-posts" class="btn btn-primary btn-lg rounded-pill shadow-sm mt-3">
+                Explore Latest Posts
+            </a>
+        </div>
+        <div class="col-12 col-lg-6 text-center">
+            <img src="https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg"
+                 class="img-fluid rounded shadow-lg" alt="DotNet Diary Banner" />
+        </div>
+    </div>
+</div>
+
+<!-- Search + Filter -->
+<div class="container my-4">
+    <div class="row">
+        <div class="col-md-8 mx-auto text-center">
+            <input type="text" id="searchInput" class="form-control form-control-lg rounded-pill shadow-sm"
+                   placeholder="Search blog posts..." />
+        </div>
+    </div>
+    <div class="row mt-3">
+        <div class="col text-center">
+            <span class="badge bg-primary filter-tag mx-1">All</span>
+            <span class="badge bg-secondary filter-tag mx-1">ASP.NET</span>
+            <span class="badge bg-secondary filter-tag mx-1">C#</span>
+            <span class="badge bg-secondary filter-tag mx-1">Entity Framework</span>
+            <span class="badge bg-secondary filter-tag mx-1">JavaScript</span>
+        </div>
+    </div>
+</div>
+
+<!-- Latest Posts -->
+<div class="container my-5" id="latest-posts">
+    <div class="row justify-content-center">
+        <div class="col-12 col-lg-10">
+            @if (Model != null && Model.Any())
+            {
+                <div class="row g-4">
+                    @foreach (var blogPost in Model)
+                    {
+                        <div class="col-12 col-md-6 col-lg-4 blog-card">
+                            <div class="card h-100 border-0 shadow-sm rounded-3 hover-zoom">
+                                @if (!string.IsNullOrEmpty(blogPost.FeaturedImageUrl))
+                                {
+                                    <img src="@blogPost.FeaturedImageUrl" alt="@blogPost.Heading"
+                                         class="card-img-top rounded-top" style="height: 200px; object-fit: cover;" />
+                                }
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="card-title fw-bold">@blogPost.Heading</h5>
+                                    <div class="text-muted small mb-2">
+                                        <i class="bi bi-person-circle me-1"></i>@blogPost.Author &nbsp;|&nbsp;
+                                        <i class="bi bi-calendar-event me-1"></i>@blogPost.PublishedDate.ToString("MMMM dd, yyyy")
+                                    </div>
+                                    <div class="mb-3">
+                                        @foreach (var tag in blogPost.Tags)
+                                        {
+                                            <span class="badge bg-secondary me-1">
+                                                <i class="bi bi-tag-fill me-1"></i>@tag.DisplayName
+                                            </span>
+                                        }
+                                    </div>
+                                    <p class="text-secondary flex-grow-1">@blogPost.ShortDescription</p>
+                                    <a class="btn btn-outline-primary mt-auto rounded-pill"
+                                       asp-area=""
+                                       asp-controller="Blogs"
+                                       asp-action="Index"
+                                       asp-route-urlHandle="@blogPost.UrlHandle">
+                                        Read More
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                </div>
+            }
+            else
+            {
+                <div class="alert alert-warning text-center mt-4">
+                    <i class="bi bi-exclamation-circle me-2"></i>No blog posts available at the moment.
+                </div>
+            }
+        </div>
+    </div>
+</div>
+
+<!-- Newsletter Section -->
+<div class="bg-light py-5 mt-5">
+    <div class="container text-center">
+        <h4 class="fw-bold">Stay Updated!</h4>
+        <p class="text-muted">Subscribe to get the latest .NET tips and articles straight to your inbox.</p>
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="input-group">
+                    <input type="email" class="form-control rounded-start-pill" placeholder="Enter your email">
+                    <button class="btn btn-primary rounded-end-pill">Subscribe</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Back to Top Button -->
+<button onclick="window.scrollTo({top: 0, behavior: 'smooth'});"
+        class="btn btn-primary rounded-circle shadow back-to-top">
+    ↑
+</button>
+
+<!-- Styles -->
+<style>
+    .hover-zoom:hover {
+        transform: translateY(-5px);
+        transition: all 0.3s ease-in-out;
+    }
+
+    .back-to-top {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        display: none;
+        z-index: 999;
+    }
+</style>
+
+<!-- Script for Search + Scroll -->
+<script>
+    const searchInput = document.getElementById("searchInput");
+    const blogCards = document.querySelectorAll(".blog-card");
+
+    searchInput.addEventListener("keyup", function () {
+        const query = this.value.toLowerCase();
+        blogCards.forEach(card => {
+            const title = card.querySelector(".card-title").textContent.toLowerCase();
+            card.style.display = title.includes(query) ? "block" : "none";
+        });
+    });
+
+    const backToTopBtn = document.querySelector(".back-to-top");
+    window.addEventListener("scroll", () => {
+        backToTopBtn.style.display = window.scrollY > 300 ? "block" : "none";
+    });
+</script>
+

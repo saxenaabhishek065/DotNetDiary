@@ -1,0 +1,123 @@
+﻿@model DotNetDiary.Web.Models.ViewModels.EditBlogPostVM
+
+<div class="bg-secondary bg-opacity-10 py-2">
+    <div class="container">
+        <h1>
+            Edit BlogPost
+        </h1>
+    </div>
+</div>
+<div class="py-5">
+    @if(Model!=null)
+    {
+        <form method="post" class="py-3">
+            <div>
+                <div class="mb-3">
+                    <label class="form-label">Id</label>
+                    <input type="text" id="id" class="form-control" asp-for="Id" />
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Heading</label>
+                    <input type="text" id="heading" class="form-control" asp-for="Heading" />
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Page Title</label>
+                    <input type="text" id="pagetitle" class="form-control" asp-for="PageTitle" />
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Page Content</label>
+                    <textarea type="text" id="content" class="form-control" asp-for="PageContent"></textarea>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Short Description</label>
+                    <input type="text" id="shortdescription" class="form-control" asp-for="ShortDescription" />
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Featured Image Upload</label>
+                    <input type="file" id="featuredimageupload" class="form-control" />
+                    @if(Model.FeaturedImageUrl!=null)
+                    {
+                        <img src="@Model.FeaturedImageUrl" id="featuredImage" style="display:block; width:300px" />
+                    }
+                    else
+                    {
+                        <img src="" id="featuredImage" style="display:none; width:300px" />
+                    }
+                    
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Featured Image Url</label>
+                    <input type="text" id="imageurl" class="form-control" asp-for="FeaturedImageUrl" />
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">URL Handle</label>
+                    <input type="text" id="urlhandle" class="form-control" asp-for="UrlHandle" />
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Publish Date</label>
+                    <input type="date" id="urlhandle" class="form-control" asp-for="PublishedDate" />
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Author</label>
+                    <input type="text" id="author" class="form-control" asp-for="Author" />
+                </div>
+                <div class="mb-3">
+                    <input class="form-check-input" type="checkbox" id="author" class="form-control" asp-for="IsVisible">
+                    <label class="form-check-label" for="flexCheckDefault">
+                        IsVisible?
+                    </label>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label"> Tags</label>
+                    <select class="form-select" asp-items="@Model.Tags" asp-for="SelectedTags"> </select>
+                </div>
+                <div class="mb-3">
+                    <button class="btn btn-dark" asp-controller="AdminBlogPost" asp-action="Add">Update</button>
+                </div>
+                <div class="mb-3">
+                    <button class="btn btn-danger" asp-controller="AdminBlogPost" asp-action="Add">Delete</button>
+                </div>
+            </div>
+
+        </form>
+    }
+
+</div>
+@section Scripts {
+    <script>
+        var editor = new FroalaEditor('#content');
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const featureduploadelement = document.getElementById("featuredimageupload");
+            const featuredImageURLelement = document.getElementById("imageurl");
+            const featuredImageelement = document.getElementById("featuredImage");
+
+            const uploadfeaturedimage = async (e) => {
+                console.log(e.target.files[0]);
+                let data = new FormData();
+                data.append('file', e.target.files[0]);
+
+                await fetch('/api/images', {
+                    method: 'POST',
+                    headers: {
+                        Accept: '*/*'
+                    },
+                    body: data
+                })
+                    .then(response => response.json())
+                    .then(result => {
+                        console.log("Full result from API:", result);
+                        featuredImageURLelement.value = result.imageURL;
+                        featuredImageelement.src = result.imageURL;
+                        featuredImageelement.style.display = "block";
+                        console.log("Image uploaded URL:", result.imageURL);
+                    });
+            };
+
+            if (featureduploadelement) {
+                featureduploadelement.addEventListener("change", uploadfeaturedimage);
+            }
+        });
+    </script>
+}

@@ -1,0 +1,840 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\controllers\\blogpostlikecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\controllers\\blogpostlikecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\views\\blogs\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\views\\blogs\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\controllers\\blogscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\controllers\\blogscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\models\\viewmodels\\blogdetailsvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\models\\viewmodels\\blogdetailsvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\models\\viewmodels\\addlikerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\models\\viewmodels\\addlikerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\models\\viewmodels\\addblogpostvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\models\\viewmodels\\addblogpostvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\models\\domain\\blogpostlike.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\models\\domain\\blogpostlike.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\models\\domain\\blogpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\models\\domain\\blogpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\repositories\\blogpostlikerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\repositories\\blogpostlikerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\repositories\\iblogpostlikerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\repositories\\iblogpostlikerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\models\\viewmodels\\addtagrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\models\\viewmodels\\addtagrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46686200-C08C-4A9D-BF34-B0A9CA33C5DB}|PasswordHasher\\PasswordHasher.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\passwordhasher\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46686200-C08C-4A9D-BF34-B0A9CA33C5DB}|PasswordHasher\\PasswordHasher.csproj|solutionrelative:passwordhasher\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Migrations\\DotNetDiaryDb\\20250822130114_Adding domainmodels for like.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DotNetDiary.Web\\Migrations\\DotNetDiaryDb\\20250822130114_Adding domainmodels for like.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\data\\dotnetdiarydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\data\\dotnetdiarydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\models\\viewmodels\\editblogpostvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\models\\viewmodels\\editblogpostvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\controllers\\admintagscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\controllers\\admintagscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\controllers\\adminblogpostcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\controllers\\adminblogpostcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\models\\viewmodels\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\models\\viewmodels\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\models\\viewmodels\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\models\\viewmodels\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\data\\authdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\data\\authdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\migrations\\20250818195746_initial authdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\migrations\\20250818195746_initial authdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Migrations\\20250818192821_Initial AuthDB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DotNetDiary.Web\\Migrations\\20250818192821_Initial AuthDB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Migrations\\AuthDb\\20250813034329_Creating AuthDb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DotNetDiary.Web\\Migrations\\AuthDb\\20250813034329_Creating AuthDb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Migrations\\AuthDb\\20250811151623_Creating Auth Database .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DotNetDiary.Web\\Migrations\\AuthDb\\20250811151623_Creating Auth Database .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Migrations\\AuthDb\\20250811141535_Create Auth Db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DotNetDiary.Web\\Migrations\\AuthDb\\20250811141535_Create Auth Db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\views\\adminblogpost\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\views\\adminblogpost\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\repositories\\blogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\repositories\\blogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\repositories\\iblogpostrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\repositories\\iblogpostrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\models\\domain\\tag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\models\\domain\\tag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\controllers\\imagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\controllers\\imagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\repositories\\cloudinaryimagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\repositories\\cloudinaryimagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\views\\adminblogpost\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\views\\adminblogpost\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\repositories\\iimagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\repositories\\iimagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\views\\admintags\\addtags.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\views\\admintags\\addtags.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\views\\adminblogpost\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\views\\adminblogpost\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\views\\admintags\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\views\\admintags\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\repositories\\tagrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\repositories\\tagrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\repositories\\itagrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\repositories\\itagrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\models\\viewmodels\\edittagrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\models\\viewmodels\\edittagrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\views\\admintags\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\views\\admintags\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|c:\\users\\er. abhishek\\source\\repos\\dotnetdiary\\dotnetdiary.web\\dotnetdiary.web.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{0F06BAED-22CE-4C3C-84C6-F38B018F343E}|DotNetDiary.Web\\DotNetDiary.Web.csproj|solutionrelative:dotnetdiary.web\\dotnetdiary.web.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "DotNetDiary.Web\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAABMAAAAAAAAAAAAAABwAAABRAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-25T11:46:52.88Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddLikeRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Models\\ViewModels\\AddLikeRequest.cs",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Models\\ViewModels\\AddLikeRequest.cs",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Models\\ViewModels\\AddLikeRequest.cs",
+              "RelativeToolTip": "DotNetDiary.Web\\Models\\ViewModels\\AddLikeRequest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T15:24:19.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BlogDetailsVM.cs",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Models\\ViewModels\\BlogDetailsVM.cs",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Models\\ViewModels\\BlogDetailsVM.cs",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Models\\ViewModels\\BlogDetailsVM.cs",
+              "RelativeToolTip": "DotNetDiary.Web\\Models\\ViewModels\\BlogDetailsVM.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAABUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T13:18:30.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BlogsController.cs",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Controllers\\BlogsController.cs",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Controllers\\BlogsController.cs",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Controllers\\BlogsController.cs",
+              "RelativeToolTip": "DotNetDiary.Web\\Controllers\\BlogsController.cs",
+              "ViewState": "AQIAACoAAAAAAAAAAAAAADQAAABBAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T19:25:33.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Views\\Blogs\\Index.cshtml",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Views\\Blogs\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Views\\Blogs\\Index.cshtml",
+              "RelativeToolTip": "DotNetDiary.Web\\Views\\Blogs\\Index.cshtml",
+              "ViewState": "AQIAAF8AAAAAAAAAAAAowHoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-08T19:46:49.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BlogPostLikeController.cs",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Controllers\\BlogPostLikeController.cs",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Controllers\\BlogPostLikeController.cs",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Controllers\\BlogPostLikeController.cs",
+              "RelativeToolTip": "DotNetDiary.Web\\Controllers\\BlogPostLikeController.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAAAACQAAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T15:22:25.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddBlogPostVM.cs",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Models\\ViewModels\\AddBlogPostVM.cs",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Models\\ViewModels\\AddBlogPostVM.cs",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Models\\ViewModels\\AddBlogPostVM.cs",
+              "RelativeToolTip": "DotNetDiary.Web\\Models\\ViewModels\\AddBlogPostVM.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAAABMAAABLAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T12:08:33.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BlogPostLike.cs",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Models\\Domain\\BlogPostLike.cs",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Models\\Domain\\BlogPostLike.cs",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Models\\Domain\\BlogPostLike.cs",
+              "RelativeToolTip": "DotNetDiary.Web\\Models\\Domain\\BlogPostLike.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAAAAUAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T12:57:15.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BlogPost.cs",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Models\\Domain\\BlogPost.cs",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Models\\Domain\\BlogPost.cs",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Models\\Domain\\BlogPost.cs",
+              "RelativeToolTip": "DotNetDiary.Web\\Models\\Domain\\BlogPost.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAAAAQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T09:18:51.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BlogPostLikeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Repositories\\BlogPostLikeRepository.cs",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Repositories\\BlogPostLikeRepository.cs",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Repositories\\BlogPostLikeRepository.cs",
+              "RelativeToolTip": "DotNetDiary.Web\\Repositories\\BlogPostLikeRepository.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAAAB4AAABhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T13:08:43.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IBlogPostLikeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Repositories\\IBlogPostLikeRepository.cs",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Repositories\\IBlogPostLikeRepository.cs",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Repositories\\IBlogPostLikeRepository.cs",
+              "RelativeToolTip": "DotNetDiary.Web\\Repositories\\IBlogPostLikeRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T13:06:58.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "DotNetDiary.Web\\Controllers\\AccountController.cs",
+              "ViewState": "AQIAADsAAAAAAAAAAAAUwEIAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T19:11:53.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "DotNetDiary.Web\\Views\\Account\\Login.cshtml",
+              "ViewState": "AQIAACcAAAAAAAAAAAAAAC0AAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-19T20:44:41.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "DotNetDiary.Web\\Views\\Home\\Index.cshtml",
+              "ViewState": "AQIAANMAAAAAAAAAAAAAAPEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T19:07:59.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AddTagRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Models\\ViewModels\\AddTagRequest.cs",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Models\\ViewModels\\AddTagRequest.cs",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Models\\ViewModels\\AddTagRequest.cs",
+              "RelativeToolTip": "DotNetDiary.Web\\Models\\ViewModels\\AddTagRequest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T09:41:40.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\appsettings.json",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\appsettings.json",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\appsettings.json",
+              "RelativeToolTip": "DotNetDiary.Web\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-18T09:33:52.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Program.cs",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Program.cs",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Program.cs",
+              "RelativeToolTip": "DotNetDiary.Web\\Program.cs",
+              "ViewState": "AQIAACEAAAAAAAAAAADwvy8AAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T09:17:54.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\PasswordHasher\\Program.cs",
+              "RelativeDocumentMoniker": "PasswordHasher\\Program.cs",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\PasswordHasher\\Program.cs",
+              "RelativeToolTip": "PasswordHasher\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T18:14:44.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "20250822130114_Adding domainmodels for like.cs",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Migrations\\DotNetDiaryDb\\20250822130114_Adding domainmodels for like.cs",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Migrations\\DotNetDiaryDb\\20250822130114_Adding domainmodels for like.cs",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Migrations\\DotNetDiaryDb\\20250822130114_Adding domainmodels for like.cs",
+              "RelativeToolTip": "DotNetDiary.Web\\Migrations\\DotNetDiaryDb\\20250822130114_Adding domainmodels for like.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAA+AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T13:01:14.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "LoginVM.cs",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Models\\ViewModels\\LoginVM.cs",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Models\\ViewModels\\LoginVM.cs",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Models\\ViewModels\\LoginVM.cs",
+              "RelativeToolTip": "DotNetDiary.Web\\Models\\ViewModels\\LoginVM.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T20:48:51.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DotNetDiaryDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Data\\DotNetDiaryDbContext.cs",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Data\\DotNetDiaryDbContext.cs",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Data\\DotNetDiaryDbContext.cs",
+              "RelativeToolTip": "DotNetDiary.Web\\Data\\DotNetDiaryDbContext.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T09:26:49.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AdminTagsController.cs",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Controllers\\AdminTagsController.cs",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Controllers\\AdminTagsController.cs",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Controllers\\AdminTagsController.cs",
+              "RelativeToolTip": "DotNetDiary.Web\\Controllers\\AdminTagsController.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAABQAAAAyAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T12:02:05.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EditBlogPostVM.cs",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Models\\ViewModels\\EditBlogPostVM.cs",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Models\\ViewModels\\EditBlogPostVM.cs",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Models\\ViewModels\\EditBlogPostVM.cs",
+              "RelativeToolTip": "DotNetDiary.Web\\Models\\ViewModels\\EditBlogPostVM.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAA6wAcAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T07:05:45.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AdminBlogPostController.cs",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Controllers\\AdminBlogPostController.cs",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Controllers\\AdminBlogPostController.cs",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Controllers\\AdminBlogPostController.cs",
+              "RelativeToolTip": "DotNetDiary.Web\\Controllers\\AdminBlogPostController.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAEYAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T10:24:36.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "DotNetDiary.Web\\Views\\Account\\Register.cshtml",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAAAGwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-19T19:13:29.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "RegisterVM.cs",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Models\\ViewModels\\RegisterVM.cs",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Models\\ViewModels\\RegisterVM.cs",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Models\\ViewModels\\RegisterVM.cs",
+              "RelativeToolTip": "DotNetDiary.Web\\Models\\ViewModels\\RegisterVM.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T19:40:46.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "20250818195746_Initial AuthDB.cs",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Migrations\\20250818195746_Initial AuthDB.cs",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Migrations\\20250818195746_Initial AuthDB.cs",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Migrations\\20250818195746_Initial AuthDB.cs",
+              "RelativeToolTip": "DotNetDiary.Web\\Migrations\\20250818195746_Initial AuthDB.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T19:57:46.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AuthDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Data\\AuthDbContext.cs",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Data\\AuthDbContext.cs",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Data\\AuthDbContext.cs",
+              "RelativeToolTip": "DotNetDiary.Web\\Data\\AuthDbContext.cs",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAiwAYAAAAyAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T18:30:40.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "20250818192821_Initial AuthDB.cs",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Migrations\\20250818192821_Initial AuthDB.cs",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Migrations\\20250818192821_Initial AuthDB.cs",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Migrations\\20250818192821_Initial AuthDB.cs",
+              "RelativeToolTip": "DotNetDiary.Web\\Migrations\\20250818192821_Initial AuthDB.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T19:28:21.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "20250813034329_Creating AuthDb.cs",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Migrations\\AuthDb\\20250813034329_Creating AuthDb.cs",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Migrations\\AuthDb\\20250813034329_Creating AuthDb.cs",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Migrations\\AuthDb\\20250813034329_Creating AuthDb.cs",
+              "RelativeToolTip": "DotNetDiary.Web\\Migrations\\AuthDb\\20250813034329_Creating AuthDb.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T03:43:29.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "20250811151623_Creating Auth Database .cs",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Migrations\\AuthDb\\20250811151623_Creating Auth Database .cs",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Migrations\\AuthDb\\20250811151623_Creating Auth Database .cs",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Migrations\\AuthDb\\20250811151623_Creating Auth Database .cs",
+              "RelativeToolTip": "DotNetDiary.Web\\Migrations\\AuthDb\\20250811151623_Creating Auth Database .cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T15:16:23.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "20250811141535_Create Auth Db.cs",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Migrations\\AuthDb\\20250811141535_Create Auth Db.cs",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Migrations\\AuthDb\\20250811141535_Create Auth Db.cs",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Migrations\\AuthDb\\20250811141535_Create Auth Db.cs",
+              "RelativeToolTip": "DotNetDiary.Web\\Migrations\\AuthDb\\20250811141535_Create Auth Db.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T14:15:35.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IBlogPostRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Repositories\\IBlogPostRepository.cs",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Repositories\\IBlogPostRepository.cs",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Repositories\\IBlogPostRepository.cs",
+              "RelativeToolTip": "DotNetDiary.Web\\Repositories\\IBlogPostRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAABRwAcAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T12:39:14.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ImagesController.cs",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Controllers\\ImagesController.cs",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Controllers\\ImagesController.cs",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Controllers\\ImagesController.cs",
+              "RelativeToolTip": "DotNetDiary.Web\\Controllers\\ImagesController.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAAvwBsAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T09:37:45.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "BlogRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Repositories\\BlogRepository.cs",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Repositories\\BlogRepository.cs",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Repositories\\BlogRepository.cs",
+              "RelativeToolTip": "DotNetDiary.Web\\Repositories\\BlogRepository.cs",
+              "ViewState": "AQIAAB0AAAAAAAAAAAAiwCcAAABNAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T12:43:08.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Views\\AdminBlogPost\\Edit.cshtml",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Views\\AdminBlogPost\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Views\\AdminBlogPost\\Edit.cshtml",
+              "RelativeToolTip": "DotNetDiary.Web\\Views\\AdminBlogPost\\Edit.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAHsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-19T18:34:11.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "DotNetDiary.Web\\wwwroot\\css\\site.css",
+              "ViewState": "AQIAAAMAAAAAAAAAAIBZwBUAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-08T20:09:47.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "DotNetDiary.Web\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAABeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T14:01:38.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Tag.cs",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Models\\Domain\\Tag.cs",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Models\\Domain\\Tag.cs",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Models\\Domain\\Tag.cs",
+              "RelativeToolTip": "DotNetDiary.Web\\Models\\Domain\\Tag.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T09:19:05.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CloudinaryImageRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Repositories\\CloudinaryImageRepository.cs",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Repositories\\CloudinaryImageRepository.cs",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Repositories\\CloudinaryImageRepository.cs",
+              "RelativeToolTip": "DotNetDiary.Web\\Repositories\\CloudinaryImageRepository.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAADgvx4AAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T09:45:04.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Views\\AdminBlogPost\\Add.cshtml",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Views\\AdminBlogPost\\Add.cshtml",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Views\\AdminBlogPost\\Add.cshtml",
+              "RelativeToolTip": "DotNetDiary.Web\\Views\\AdminBlogPost\\Add.cshtml",
+              "ViewState": "AQIAAD0AAAAAAAAAAIBZwEgAAABPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-19T10:30:23.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "IImageRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Repositories\\IImageRepository.cs",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Repositories\\IImageRepository.cs",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Repositories\\IImageRepository.cs",
+              "RelativeToolTip": "DotNetDiary.Web\\Repositories\\IImageRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T09:43:16.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "AddTags.cshtml",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Views\\AdminTags\\AddTags.cshtml",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Views\\AdminTags\\AddTags.cshtml",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Views\\AdminTags\\AddTags.cshtml",
+              "RelativeToolTip": "DotNetDiary.Web\\Views\\AdminTags\\AddTags.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-25T12:09:32.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "List.cshtml",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Views\\AdminBlogPost\\List.cshtml",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Views\\AdminBlogPost\\List.cshtml",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Views\\AdminBlogPost\\List.cshtml",
+              "RelativeToolTip": "DotNetDiary.Web\\Views\\AdminBlogPost\\List.cshtml",
+              "ViewState": "AQIAABEAAAAAAAAAAAAkwCMAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-19T17:04:51.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Views\\AdminTags\\Edit.cshtml",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Views\\AdminTags\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Views\\AdminTags\\Edit.cshtml",
+              "RelativeToolTip": "DotNetDiary.Web\\Views\\AdminTags\\Edit.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAABDAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-16T13:44:23.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "List.cshtml",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Views\\AdminTags\\List.cshtml",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Views\\AdminTags\\List.cshtml",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Views\\AdminTags\\List.cshtml",
+              "RelativeToolTip": "DotNetDiary.Web\\Views\\AdminTags\\List.cshtml",
+              "ViewState": "AQIAABIAAAAAAAAAAADwvxcAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-03T09:53:37.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ITagRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Repositories\\ITagRepository.cs",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Repositories\\ITagRepository.cs",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Repositories\\ITagRepository.cs",
+              "RelativeToolTip": "DotNetDiary.Web\\Repositories\\ITagRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T07:50:51.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "TagRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Repositories\\TagRepository.cs",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Repositories\\TagRepository.cs",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Repositories\\TagRepository.cs",
+              "RelativeToolTip": "DotNetDiary.Web\\Repositories\\TagRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAABDAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T07:55:57.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "EditTagRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Models\\ViewModels\\EditTagRequest.cs",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\Models\\ViewModels\\EditTagRequest.cs",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\Models\\ViewModels\\EditTagRequest.cs",
+              "RelativeToolTip": "DotNetDiary.Web\\Models\\ViewModels\\EditTagRequest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T07:06:50.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "DotNetDiary.Web",
+              "DocumentMoniker": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\DotNetDiary.Web.csproj",
+              "RelativeDocumentMoniker": "DotNetDiary.Web\\DotNetDiary.Web.csproj",
+              "ToolTip": "C:\\Users\\Er. Abhishek\\source\\repos\\DotNetDiary\\DotNetDiary.Web\\DotNetDiary.Web.csproj",
+              "RelativeToolTip": "DotNetDiary.Web\\DotNetDiary.Web.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-06-18T09:53:30.985Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

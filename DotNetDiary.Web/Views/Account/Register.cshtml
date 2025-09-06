@@ -1,0 +1,108 @@
+﻿@model DotNetDiary.Web.Models.ViewModels.RegisterVM
+
+<div class="container mx-auto">
+    <div class="row justify-content-center">
+        <div class="col-12 col-lg-6">
+
+            <h1 class="mt-3 mb-4 h3">Register</h1>
+
+            <!-- Success Message -->
+            @if (TempData["SuccessMessage"] != null)
+            {
+                <div class="alert alert-success alert-dismissible fade show" role="alert">
+                    @TempData["SuccessMessage"]
+                    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                </div>
+            }
+
+            <!-- Error Message -->
+            @if (TempData["ErrorMessage"] != null)
+            {
+                <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                    @TempData["ErrorMessage"]
+                    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                </div>
+            }
+
+            <form method="post">
+
+                <!-- Username -->
+                <div class="mb-3">
+                    <label asp-for="Username" class="form-label">Username</label>
+                    <input asp-for="Username" type="text" id="username" class="form-control" />
+                    <span asp-validation-for="Username" class="text-danger"></span>
+                </div>
+
+                <!-- Email -->
+                <div class="mb-3">
+                    <label asp-for="Email" class="form-label">Email</label>
+                    <input asp-for="Email" type="email" id="email" class="form-control" />
+                    <span asp-validation-for="Email" class="text-danger"></span>
+                </div>
+
+                <!-- Password -->
+                <div class="mb-3">
+                    <label asp-for="Password" class="form-label">Password</label>
+                    <input asp-for="Password" type="password" id="password" class="form-control" />
+                    <span asp-validation-for="Password" class="text-danger"></span>
+
+                    <!-- Password suggestion -->
+                    <small class="form-text text-muted">
+                        Use at least 8 characters, including uppercase, lowercase, numbers, and symbols.
+                    </small>
+
+                    <!-- Strength meter -->
+                    <div class="progress mt-2" style="height: 6px;">
+                        <div id="password-strength" class="progress-bar" role="progressbar"></div>
+                    </div>
+                </div>
+
+                <!-- Submit -->
+                <div class="mb-3">
+                    <button type="submit" class="btn btn-dark w-100">Submit</button>
+                </div>
+
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        const passwordInput = document.getElementById("password");
+        const strengthBar = document.getElementById("password-strength");
+
+        passwordInput.addEventListener("input", () => {
+            const val = passwordInput.value;
+            let strength = 0;
+
+            if (val.length >= 8) strength += 1;
+            if (/[A-Z]/.test(val)) strength += 1;
+            if (/[0-9]/.test(val)) strength += 1;
+            if (/[^A-Za-z0-9]/.test(val)) strength += 1;
+
+            switch (strength) {
+                case 0:
+                    strengthBar.style.width = "0%";
+                    strengthBar.className = "progress-bar";
+                    break;
+                case 1:
+                    strengthBar.style.width = "25%";
+                    strengthBar.className = "progress-bar bg-danger";
+                    break;
+                case 2:
+                    strengthBar.style.width = "50%";
+                    strengthBar.className = "progress-bar bg-warning";
+                    break;
+                case 3:
+                    strengthBar.style.width = "75%";
+                    strengthBar.className = "progress-bar bg-info";
+                    break;
+                case 4:
+                    strengthBar.style.width = "100%";
+                    strengthBar.className = "progress-bar bg-success";
+                    break;
+            }
+        });
+    </script>
+}

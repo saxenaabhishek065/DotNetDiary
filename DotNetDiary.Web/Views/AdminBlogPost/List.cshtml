@@ -1,0 +1,46 @@
+﻿@model List<DotNetDiary.Web.Models.Domain.BlogPost>
+
+<div class="bg-secondary bg-opacity-10 py-2">
+    <div class="container">
+        <h1>
+            Show All Blogposts
+        </h1>
+    </div>
+</div>
+<div class="container py-5">
+    <table class="table">
+        <thead>
+            <tr>
+            <td>Id</td>
+            <td>Heading</td>
+            <td>Tags</td>
+            <td></td>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach(var blogs in Model)
+            {
+                <tr>
+                <td>@blogs.Id</td>
+                <td>@blogs.Heading</td>
+                <td>
+                    <div class="d-flex">
+                        @foreach(var tag in blogs.Tags)
+                          {
+                                <span class="badge bg-secondary"> @tag.Name </span>
+                          }
+                        </div>
+                </td>
+                <td>
+                        <a asp-area="" asp-controller="AdminBlogPost" asp-action="Edit" asp-route-id="@blogs.Id">
+                            Edit
+                    </a>
+
+                </td>
+                </tr>
+                
+            }
+        </tbody>
+    </table>
+</div>
+

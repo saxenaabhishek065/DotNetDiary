@@ -1,0 +1,122 @@
+﻿@using Microsoft.AspNetCore.Identity
+@model DotNetDiary.Web.Models.ViewModels.BlogDetailsVM
+@inject SignInManager<IdentityUser> signInManager
+@inject UserManager<IdentityUser> userManager
+@{
+    ViewData["Title"] = Model.PageTitle;
+}
+
+<!-- Add Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-12 col-lg-8">
+
+            @if (Model != null)
+            {
+                <!-- Blog Header -->
+                <div class="mb-4 text-center">
+                    <h1 class="fw-bold mb-2">@Model.Heading</h1>
+                    <div class="text-muted small">
+                        <span><i class="bi bi-person-circle me-1"></i>@Model.Author</span> &nbsp;|&nbsp;
+                        <span><i class="bi bi-calendar-event me-1"></i>@Model.PublishedDate.ToString("MMMM dd, yyyy")</span>
+                    </div>
+                    <div class="mb-3">
+                        @if (signInManager.IsSignedIn(User))
+                        {
+                            <a id="btnLike" style="cursor: pointer; @(Model.Liked ? "pointer-events:none; opacity:0.6;" : "")">
+                                <i id="likeIcon" class="bi @(Model.Liked ? "bi-hand-thumbs-up-fill" : "bi-hand-thumbs-up")"></i>
+                            </a>
+                        }
+                        <span id="likeCount">@Model.TotalLikes</span> Likes
+                    </div>
+                </div>
+
+                <!-- Tags -->
+                @if (Model.Tags != null && Model.Tags.Any())
+                {
+                    <div class="mb-4 text-center">
+                        @foreach (var tag in Model.Tags)
+                        {
+                            <span class="badge rounded-pill bg-secondary px-3 py-2 me-1">
+                                <i class="bi bi-tag-fill me-1"></i>@tag.DisplayName
+                            </span>
+                        }
+                    </div>
+                }
+
+                <!-- Featured Image -->
+                @if (!string.IsNullOrEmpty(Model.FeaturedImageUrl))
+                {
+                    <div class="mb-4 text-center">
+                        <img src="@Model.FeaturedImageUrl" alt="@Model.ShortDescription" class="img-fluid rounded shadow-sm" />
+                    </div>
+                }
+
+                <!-- Blog Content -->
+                <div class="blog-details-content mb-5">
+                    @Html.Raw(Model.PageContent)
+                </div>
+            }
+            else
+            {
+                <div class="alert alert-warning text-center">
+                    <i class="bi bi-exclamation-triangle-fill me-2"></i>Page Not Found!
+                </div>
+            }
+
+        </div>
+    </div>
+</div>
+
+<section>
+
+    <script>
+        const btnLikeElement = document.getElementById('btnLike');
+        const likeCountElement = document.getElementById('likeCount');
+        const likeIconElement = document.getElementById('likeIcon');
+
+        async function addLikeForBlog() {
+            try {
+                const response = await fetch('/api/BlogPostLike/Add', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Accept': "*/*"
+                    },
+                    body: JSON.stringify({
+                        BlogPostId: '@Model.Id',
+                        UserId: '@userManager.GetUserId(User)'
+                    })
+                });
+
+                if (response.ok) {
+                    const data = await response.json();
+
+                    if (data.totalLikes !== undefined) {
+                        likeCountElement.innerText = data.totalLikes;
+                    } else {
+                        likeCountElement.innerText = parseInt(likeCountElement.innerText) + 1;
+                    }
+
+                    likeIconElement.classList.remove("bi-hand-thumbs-up");
+                    likeIconElement.classList.add("bi-hand-thumbs-up-fill");
+
+                    // Disable button after first like
+                    btnLikeElement.style.pointerEvents = "none";
+                    btnLikeElement.style.opacity = "0.6";
+                } else {
+                    console.error("Failed to add like:", response.statusText);
+                }
+            } catch (err) {
+                console.error("Error adding like:", err);
+            }
+        }
+
+        // Only attach event if not already liked
+        if (btnLikeElement && !@Model.Liked.ToString().ToLower()) {
+            btnLikeElement.addEventListener('click', addLikeForBlog);
+        }
+    </script>
+</section>

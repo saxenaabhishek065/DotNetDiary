@@ -1,0 +1,23 @@
+﻿@model DotNetDiary.Web.Models.ViewModels.AddTagRequest
+
+<div class="bg-opacity-10">
+    <div class="accordion-body">
+        <h1> Add new tag</h1>
+    </div>
+    <div>
+        <form id="userForm" method="post">
+            <div class="mb-3">
+                <label for="name" class="form-label">Name</label>
+                <input type="text" class="form-control" id="name" asp-for="Name" required>
+            </div>
+            <div class="mb-3">
+                <label for="displayName" class="form-label">Display Name</label>
+                <input type="text" class="form-control" id="displayName" asp-for="DisplayName" required>
+            </div>
+            <div class="d-grid gap-2">
+                <button type="submit" class="btn btn-primary btn-dark" asp-action="AddTags">Add Tag</button>
+            </div>
+        </form>
+    </div>
+
+</div>
